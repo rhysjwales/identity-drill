@@ -2,7 +2,7 @@
   "name": "identity-drill",
   "private": true,
   "version": "0.1.0",
-  "description": "Scripted, browser-only defender drill for AI agent identity controls (Scenario A).",
+  "description": "Scripted, browser-only defender drill for identity and AI controls across Scenarios A (poisoned ticket), B (decoy credential) and C (helpdesk reset).",
   "type": "module",
   "scripts": {
     "dev": "vite",
