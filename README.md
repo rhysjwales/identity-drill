@@ -10,7 +10,7 @@ Scripted simulation based on published incidents. Fictional tenant. No AI model 
 
 ## Status
 
-This project is **local only**. It is not pushed, not deployed automatically, not linked from `rhysj.wales`, and has no configured git remote.
+This is the standalone source for Identity Drill, with Scenarios A, B and C. The website copy on `rhysj.wales` is kept separately.
 
 ## Technical guarantees
 
