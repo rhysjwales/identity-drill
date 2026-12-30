@@ -1,12 +1,38 @@
 # Identity Drill
 
-Identity Drill is a static, browser-only portfolio exercise for identity and access management (IAM) controls in the fictional **Severn Valley Logistics Ltd** tenant. It lets a visitor switch controls on or off, run deterministic scenarios step by step, and inspect how prevention and detection behave separately across three scenarios:
+Identity Drill is a browser exercise where you switch security controls on and off, then see what happens in three identity and access management (IAM) scenarios. All three take place at a fictional company, Severn Valley Logistics Ltd.
+
+[**Play it**](https://rhysj.wales/tools/identity-drill/) | [Read the case study](https://rhysj.wales/tools/identity-drill/case-study/) | [More of my work on rhysj.wales](https://rhysj.wales)
+
+![Identity Drill showing sample data](docs/screenshot.png)
+
+There are three scenarios:
 
 - **Scenario A: Poisoned ticket** (Autonomous Procurement Agent `bp-procure-002` reading a supplier ticket with a hidden request aimed at the agent).
 - **Scenario B: Decoy credential** (a compromised automated recon script scanning a developer workspace and testing a planted powerless canary `svl-prod-erp-sync-canary`).
 - **Scenario C: Helpdesk reset** (short opener where an impersonator phones the IT helpdesk with scraped details and urgency pressure, pointing to the Helpdesk Reset Guard in the Entra AI Identity Auditor).
 
-Scripted simulation based on published incidents. Fictional tenant. No AI model runs here.
+The scenarios are scripted and based on published incidents. No AI model runs here.
+
+## Why it matters
+
+A control can stop an attack, detect it, or do neither. The drill shows the difference using a malicious support ticket read by an AI agent, a planted decoy credential and a fake call to the IT helpdesk.
+
+## What this project shows
+
+IAM controls for staff and AI agents, modelling scenarios as tested rules in React and TypeScript, and building a browser app that keeps everything on the visitor's device.
+
+## Quick start
+
+```bash
+git clone https://github.com/rhysjwales/identity-drill.git
+cd identity-drill
+npm ci
+npm test
+npm run dev
+```
+
+The included sample data is fictional. No real people, companies or access records are used in the samples.
 
 ## Status
 
@@ -61,7 +87,7 @@ Models a phone social-engineering attempt against the IT helpdesk using publicly
    - `Risky sign-in alerting (alert only, no auto-revoke)`
 2. Exact 8-row outcome counts: **Blocked 6**, **Caught by the decoy 0**, **Caught but continued 1**, **Succeeded 1**.
 3. Deciding control precedence: out-of-band callback, then privileged reset gate, else `No control stopped this run`.
-4. No NHI finding IDs are invented for helpdesk social engineering; result cards point to the **Helpdesk Reset Guard** inside the Entra AI Identity Auditor (`https://rhysj.wales/tools/entra-ai-identity-auditor/`).
+4. No NHI finding IDs are invented for helpdesk social engineering; result cards point to the **Helpdesk Reset Guard** inside the Entra AI Identity Auditor (`https://rhysj.wales/tools/entra-auditor/`).
 
 ## Run locally
 
