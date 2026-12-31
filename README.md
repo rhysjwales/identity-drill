@@ -1,5 +1,9 @@
 # Identity Drill
 
+
+
+> **Flagship hub:** Try the interactive cyber defence game, Identity Drill and offline Audit Workbench in [Agent Gate Practice mode (Identity Drill)](https://rhysj.wales/tools/agent-gate/?mode=drill) on [rhysj.wales](https://rhysj.wales/tools/agent-gate/).
+
 Identity Drill is a browser exercise where you switch security controls on and off, then see what happens in three identity and access management (IAM) scenarios. All three take place at a fictional company, Severn Valley Logistics Ltd.
 
 [**Play it**](https://rhysj.wales/tools/identity-drill/) | [Read the case study](https://rhysj.wales/tools/identity-drill/case-study/) | [More of my work on rhysj.wales](https://rhysj.wales)
